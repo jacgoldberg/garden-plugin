@@ -1,0 +1,15 @@
+{
+  "name": "the-garden",
+  "description": "The garden, a live view of your Claude Code sessions",
+  "owner": {
+    "name": "jacgoldberg"
+  },
+  "plugins": [
+    {
+      "name": "garden",
+      "source": "./plugins/garden",
+      "description": "A small live garden on your own computer that shows what your Claude Code sessions and their helpers are doing, and who needs you.",
+      "category": "productivity"
+    }
+  ]
+}

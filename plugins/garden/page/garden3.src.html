@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Garden</title>
+<link rel="stylesheet" href="garden3.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"},"integrity":{"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js":"sha384-IDC7sAMAIMB/TZ6dgKKPPAKZ2bXXXP8+FBMBC8cU319eBhKITx+PaalhfDkDNH28"}}</script>
+</head><body>
+<canvas id="c" aria-hidden="true"></canvas>
+<header><button id="back" hidden>Back</button><button id="today"></button><span id="clock"></span></header>
+<nav id="labels" aria-label="Garden"></nav>
+<nav id="crew" aria-label="Gardeners"></nav>
+<div id="honk" hidden>HONK</div>
+<section id="card" aria-live="polite" hidden></section>
+<button id="help" aria-expanded="false" aria-label="What the plants mean">?</button>
+<div id="note" role="status" hidden>Not updating</div>
+<div id="test" hidden><b>Test</b></div>
+<div id="legend" hidden></div>
+<section id="board" class="panel" aria-label="Board" hidden><div id="bhead" class="bhead"><h2></h2><button>Close</button></div><div id="cards" class="cards"></div></section>
+<div id="veil" aria-hidden="true"></div>
+<script type="module" src="garden3.js"></script>
+</body></html>
