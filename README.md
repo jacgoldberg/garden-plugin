@@ -16,7 +16,7 @@ And there is a goose.
 - Python 3.8 or newer. Check with `python3 --version`, or `python --version` on Windows. Get it from [python.org](https://www.python.org/downloads/).
 - A web browser, and the internet the first time you open the page (see "What leaves your computer").
 
-It is made for Windows, Mac and Linux. So far it has only been tested on Windows.
+It is made for Windows, Mac and Linux. It has been tested on Windows and Mac, not yet on Linux.
 
 ## Install
 
