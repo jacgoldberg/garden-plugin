@@ -20,7 +20,7 @@ It is made for Windows, Mac and Linux. It has been tested on Windows and Mac, no
 
 ## Install
 
-In a terminal. The repository is private for now, so your GitHub account needs access first:
+In a terminal. You don't need a GitHub account:
 
 ```
 claude plugin marketplace add jacgoldberg/garden-plugin
